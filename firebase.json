@@ -1,0 +1,22 @@
+{
+  "functions": {
+    "source": "functions",
+    "predeploy": [
+      "pnpm run build:functions"
+    ]
+  },
+  "emulators": {
+    "functions": {
+      "host": "0.0.0.0",
+      "port": 5001,
+      "env": {
+        "GEMINI_API_KEY": "AIzaSyA533SRcvtar0vKC01vZVCsNe8ZKUE57cg"
+      }
+    },
+    "ui": {
+      "enabled": true,
+      "host": "0.0.0.0",
+      "port": 4000
+    }
+  }
+}
